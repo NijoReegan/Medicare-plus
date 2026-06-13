@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediCare Plus - Premium healthcare services with expert doctors and modern facilities">
+  <title>MediCare Plus | Premium Healthcare Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <svg width="48" height="48" viewBox="0 0 64 64" fill="none">
+          <path d="M32 8L32 56M8 32L56 32" stroke="#2CB1BC" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="24" stroke="#0F4C81" stroke-width="3" fill="none"/>
+        </svg>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div class="floating-shapes" aria-hidden="true">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
+          <path d="M32 8L32 56M8 32L56 32" stroke="#2CB1BC" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="24" stroke="#0F4C81" stroke-width="3" fill="none"/>
+        </svg>
+        <span>MediCare<span class="text-accent">+</span></span>
+      </a>
+      <div class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Appointment</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge" data-reveal="fade-up">Welcome to MediCare+</span>
+        <h1 data-reveal="fade-up" data-delay="200">
+          Your Health Is<br>
+          <span class="text-gradient">Our Priority</span>
+        </h1>
+        <p data-reveal="fade-up" data-delay="400">
+          Experience world-class healthcare with our team of expert physicians,
+          state-of-the-art facilities, and compassionate care tailored to you and your family.
+        </p>
+        <div class="hero-buttons" data-reveal="fade-up" data-delay="600">
+          <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
+        </div>
+        <div class="hero-stats" data-reveal="fade-up" data-delay="800">
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="25">0</span>
+            <span class="hero-stat-label">Years Experience</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="50000">0</span>
+            <span class="hero-stat-label">Happy Patients</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="150">0</span>
+            <span class="hero-stat-label">Expert Doctors</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="98">0</span>
+            <span class="hero-stat-label">% Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" data-reveal="fade-left" data-delay="300">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-placeholder">
+            <svg width="400" height="400" viewBox="0 0 400 400" fill="none">
+              <circle cx="200" cy="180" r="80" fill="#2CB1BC" opacity="0.15"/>
+              <circle cx="200" cy="180" r="60" fill="#2CB1BC" opacity="0.1"/>
+              <path d="M200 100c-44 0-80 36-80 80s36 80 80 80 80-36 80-80-36-80-80-80zm0 140c-33 0-60-27-60-60s27-60 60-60 60 27 60 60-27 60-60 60z" fill="#0F4C81" opacity="0.08"/>
+              <rect x="175" y="170" width="50" height="6" rx="3" fill="#2CB1BC" opacity="0.6"/>
+              <rect x="185" y="182" width="30" height="6" rx="3" fill="#2CB1BC" opacity="0.4"/>
+              <path d="M160 340q40-60 80-20t80 20" stroke="#0F4C81" stroke-width="2" fill="none" opacity="0.2"/>
+            </svg>
+          </div>
+          <div class="floating-card card-1">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#2CB1BC"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" stroke="white" stroke-width="2" fill="none"/></svg>
+            <span>24/7 Emergency</span>
+          </div>
+          <div class="floating-card card-2">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#0F4C81"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            <span>98% Satisfied</span>
+          </div>
+          <div class="floating-card card-3">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#2CB1BC"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>+150 Doctors</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">About Us</span>
+        <h2>Providing Excellence in<br><span class="text-gradient">Healthcare</span></h2>
+        <p>For over two decades, MediCare+ has been at the forefront of medical innovation, delivering compassionate care and advanced treatments to our community.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-image" data-reveal="fade-right">
+          <div class="about-image-placeholder">
+            <svg width="500" height="400" viewBox="0 0 500 400" fill="none">
+              <rect x="60" y="40" width="380" height="320" rx="20" fill="#F5F9FC" stroke="#0F4C81" stroke-width="2" stroke-dasharray="8 8"/>
+              <rect x="40" y="20" width="380" height="320" rx="20" fill="url(#buildingGrad)" opacity="0.9"/>
+              <defs>
+                <linearGradient id="buildingGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0F4C81"/>
+                  <stop offset="100%" stop-color="#2CB1BC"/>
+                </linearGradient>
+              </defs>
+              <rect x="100" y="80" width="80" height="120" rx="4" fill="white" opacity="0.15"/>
+              <rect x="200" y="80" width="80" height="120" rx="4" fill="white" opacity="0.15"/>
+              <rect x="300" y="80" width="80" height="120" rx="4" fill="white" opacity="0.15"/>
+              <rect x="100" y="220" width="80" height="80" rx="4" fill="white" opacity="0.15"/>
+              <rect x="200" y="220" width="80" height="80" rx="4" fill="white" opacity="0.15"/>
+              <rect x="300" y="220" width="80" height="80" rx="4" fill="white" opacity="0.15"/>
+            </svg>
+          </div>
+          <div class="experience-badge">
+            <span class="exp-number">25+</span>
+            <span class="exp-text">Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-content" data-reveal="fade-left">
+          <div class="about-card">
+            <div class="about-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2CB1BC" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>Our Mission</h3>
+            <p>To provide accessible, high-quality healthcare with compassion and innovation, improving lives one patient at a time.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2CB1BC" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </div>
+            <h3>Our Vision</h3>
+            <p>To be the most trusted healthcare institution, setting global standards for patient-centered medical excellence.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats" data-reveal="fade-up">
+        <div class="stat-item">
+          <span class="stat-number" data-count="25">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Years</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="50000">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Patients</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="150">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Doctors</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="15">0</span>
+          <span class="stat-suffix">+</span>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">Our Services</span>
+        <h2>Comprehensive<br><span class="text-gradient">Medical Services</span></h2>
+        <p>From routine check-ups to specialized treatments, we offer a full spectrum of healthcare services under one roof.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-reveal="fade-up" data-delay="100">
+          <div class="service-icon">
+            <img src="assets/icons/general-consultation.svg" alt="General Consultation" width="48" height="48" loading="lazy">
+          </div>
+          <h3>General Consultation</h3>
+          <p>Expert primary care for all ages with thorough check-ups and personalized health advice.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+        <div class="service-card" data-reveal="fade-up" data-delay="200">
+          <div class="service-icon">
+            <img src="assets/icons/pediatrics.svg" alt="Pediatrics" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Pediatrics</h3>
+          <p>Specialized care for children from infancy through adolescence with a gentle approach.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+        <div class="service-card" data-reveal="fade-up" data-delay="300">
+          <div class="service-icon">
+            <img src="assets/icons/dental.svg" alt="Dental Care" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Dental Care</h3>
+          <p>Comprehensive dental services from routine cleanings to advanced cosmetic procedures.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+        <div class="service-card" data-reveal="fade-up" data-delay="400">
+          <div class="service-icon">
+            <img src="assets/icons/diagnostics.svg" alt="Diagnostics" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Diagnostics</h3>
+          <p>State-of-the-art diagnostic imaging and laboratory services for accurate results.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+        <div class="service-card" data-reveal="fade-up" data-delay="500">
+          <div class="service-icon">
+            <img src="assets/icons/emergency.svg" alt="Emergency Care" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Emergency Care</h3>
+          <p>24/7 emergency services with rapid response teams and critical care expertise.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+        <div class="service-card" data-reveal="fade-up" data-delay="600">
+          <div class="service-icon">
+            <img src="assets/icons/pharmacy.svg" alt="Pharmacy" width="48" height="48" loading="lazy">
+          </div>
+          <h3>Pharmacy</h3>
+          <p>Fully stocked pharmacy with licensed pharmacists for expert medication guidance.</p>
+          <a href="#appointment" class="service-link">Book Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="doctors section" id="doctors">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">Our Doctors</span>
+        <h2>Meet Our<br><span class="text-gradient">Expert Team</span></h2>
+        <p>Our physicians are leaders in their fields, committed to providing the highest standard of medical care.</p>
+      </div>
+      <div class="doctors-grid">
+        <div class="doctor-card" data-reveal="fade-up" data-delay="100">
+          <div class="doctor-image">
+            <div class="doctor-avatar">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="45" r="25" fill="#0F4C81" opacity="0.15"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" fill="#0F4C81" opacity="0.15"/>
+                <circle cx="60" cy="45" r="25" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="doctor-exp">15+ yrs</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Sarah Mitchell</h3>
+            <span class="doctor-specialty">Cardiologist</span>
+            <p>MD, FACC - Harvard Medical School</p>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+              <a href="#" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card" data-reveal="fade-up" data-delay="200">
+          <div class="doctor-image">
+            <div class="doctor-avatar">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="45" r="25" fill="#0F4C81" opacity="0.15"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" fill="#0F4C81" opacity="0.15"/>
+                <circle cx="60" cy="45" r="25" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="doctor-exp">12+ yrs</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. James Chen</h3>
+            <span class="doctor-specialty">Neurologist</span>
+            <p>MD, PhD - Johns Hopkins University</p>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+              <a href="#" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="doctor-card" data-reveal="fade-up" data-delay="300">
+          <div class="doctor-image">
+            <div class="doctor-avatar">
+              <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="45" r="25" fill="#0F4C81" opacity="0.15"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" fill="#0F4C81" opacity="0.15"/>
+                <circle cx="60" cy="45" r="25" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+                <path d="M20 105c0-22 18-40 40-40s40 18 40 40" stroke="#2CB1BC" stroke-width="1.5" fill="none" opacity="0.3"/>
+              </svg>
+            </div>
+            <div class="doctor-exp">10+ yrs</div>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Emily Rodriguez</h3>
+            <span class="doctor-specialty">Pediatrician</span>
+            <p>MD, FAAP - Stanford Medical Center</p>
+            <div class="doctor-social">
+              <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+              <a href="#" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="appointment section" id="appointment">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">Book Appointment</span>
+        <h2>Schedule Your<br><span class="text-gradient">Visit Today</span></h2>
+        <p>Take the first step towards better health. Book an appointment with our expert doctors at your convenience.</p>
+      </div>
+      <div class="appointment-wrapper" data-reveal="fade-up">
+        <div class="appointment-info">
+          <div class="appointment-info-card glass">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2CB1BC" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div>
+              <h4>Clinic Hours</h4>
+              <p>Mon-Fri: 8:00 AM - 8:00 PM<br>Sat: 9:00 AM - 5:00 PM<br>Sun: Emergency Only</p>
+            </div>
+          </div>
+          <div class="appointment-info-card glass">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2CB1BC" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div>
+              <h4>Emergency</h4>
+              <p>+1 (555) 123-4567<br>24/7 Available</p>
+            </div>
+          </div>
+          <div class="appointment-info-card glass">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2CB1BC" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <h4>Location</h4>
+              <p>123 Healthcare Blvd<br>Medical District, NY 10001</p>
+            </div>
+          </div>
+        </div>
+        <form class="appointment-form glass" id="appointmentForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" placeholder="John Doe" required autocomplete="name">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="john@example.com" required autocomplete="email">
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+1 (555) 000-0000" required autocomplete="tel">
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="doctor">Select Doctor</label>
+              <select id="doctor" required>
+                <option value="">Choose a doctor</option>
+                <option value="Dr. Sarah Mitchell">Dr. Sarah Mitchell - Cardiologist</option>
+                <option value="Dr. James Chen">Dr. James Chen - Neurologist</option>
+                <option value="Dr. Emily Rodriguez">Dr. Emily Rodriguez - Pediatrician</option>
+              </select>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <input type="time" id="time" required>
+              <span class="form-error"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" rows="3" placeholder="Describe your symptoms or reason for visit..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Book Appointment</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">Testimonials</span>
+        <h2>What Our<br><span class="text-gradient">Patients Say</span></h2>
+        <p>Hear from our patients about their experiences and the care they received at MediCare+.</p>
+      </div>
+      <div class="testimonials-slider" data-reveal="fade-up">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p>"The care I received at MediCare+ was exceptional. Dr. Mitchell took the time to explain everything and made me feel truly heard. The facilities are world-class."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="18" r="10" fill="#0F4C81" opacity="0.2"/>
+                  <path d="M8 44c0-12 7-20 16-20s16 8 16 20" fill="#0F4C81" opacity="0.2"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Sarah Johnson</h4>
+                <span>Patient</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p>"I brought my son to Dr. Rodriguez for his annual check-up, and she was amazing with him. The pediatric wing is child-friendly and the staff is incredibly kind."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="18" r="10" fill="#0F4C81" opacity="0.2"/>
+                  <path d="M8 44c0-12 7-20 16-20s16 8 16 20" fill="#0F4C81" opacity="0.2"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Michael Torres</h4>
+                <span>Parent</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#2CB1BC"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p>"The emergency care team saved my father's life. Their rapid response and expertise made all the difference. We're forever grateful to MediCare+."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="18" r="10" fill="#0F4C81" opacity="0.2"/>
+                  <path d="M8 44c0-12 7-20 16-20s16 8 16 20" fill="#0F4C81" opacity="0.2"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Lisa Park</h4>
+                <span>Patient Family</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-controls">
+          <button class="testimonial-btn active" data-index="0" aria-label="Testimonial 1"></button>
+          <button class="testimonial-btn" data-index="1" aria-label="Testimonial 2"></button>
+          <button class="testimonial-btn" data-index="2" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">FAQ</span>
+        <h2>Frequently Asked<br><span class="text-gradient">Questions</span></h2>
+        <p>Find answers to common questions about our services, appointments, and clinic policies.</p>
+      </div>
+      <div class="faq-list" data-reveal="fade-up">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do I book an appointment?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>You can book an appointment through our online booking form on this website, call us at +1 (555) 123-4567, or visit our clinic in person. We recommend booking in advance to secure your preferred time slot.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What insurance plans do you accept?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We accept most major insurance plans including Aetna, Blue Cross Blue Shield, Cigna, UnitedHealthcare, and Medicare. Please contact our billing department to verify your specific coverage.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What are your visiting hours?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>General visiting hours are from 10:00 AM to 8:00 PM daily. ICU and special care units may have different hours. We ask visitors to check in at the reception desk upon arrival.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer telemedicine consultations?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we offer secure video consultations for follow-up visits and non-emergency concerns. You can schedule a telemedicine appointment through our booking system and receive a link to join the virtual visit.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>What should I bring to my first appointment?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Please bring a valid photo ID, your insurance card, a list of current medications, any relevant medical records, and your completed patient intake form (available on our website or at reception).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-reveal="fade-up">
+        <span class="section-badge">Contact Us</span>
+        <h2>Get In<br><span class="text-gradient">Touch</span></h2>
+        <p>Have questions or need assistance? We're here to help. Reach out to us through any of the channels below.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-reveal="fade-right">
+          <div class="contact-card glass">
+            <div class="contact-icon">
+              <img src="assets/icons/phone.svg" alt="Phone" width="24" height="24" loading="lazy">
+            </div>
+            <h4>Phone</h4>
+            <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+          </div>
+          <div class="contact-card glass">
+            <div class="contact-icon">
+              <img src="assets/icons/email.svg" alt="Email" width="24" height="24" loading="lazy">
+            </div>
+            <h4>Email</h4>
+            <p>info@medicareplus.com<br>support@medicareplus.com</p>
+          </div>
+          <div class="contact-card glass">
+            <div class="contact-icon">
+              <img src="assets/icons/location.svg" alt="Location" width="24" height="24" loading="lazy">
+            </div>
+            <h4>Address</h4>
+            <p>123 Healthcare Boulevard<br>Medical District, NY 10001</p>
+          </div>
+          <div class="contact-card glass">
+            <div class="contact-icon">
+              <img src="assets/icons/clock.svg" alt="Hours" width="24" height="24" loading="lazy">
+            </div>
+            <h4>Working Hours</h4>
+            <p>Mon-Fri: 8:00 AM - 8:00 PM<br>Sat: 9:00 AM - 5:00 PM</p>
+          </div>
+        </div>
+        <div class="contact-form-wrapper" data-reveal="fade-left">
+          <form class="contact-form glass" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" placeholder="John Doe" required autocomplete="name">
+                <span class="form-error"></span>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Your Email</label>
+                <input type="email" id="contactEmail" placeholder="john@example.com" required autocomplete="email">
+                <span class="form-error"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="How can we help you?" required>
+              <span class="form-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" rows="5" placeholder="Tell us more about your inquiry..." required></textarea>
+              <span class="form-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+          <div class="map-placeholder">
+            <svg width="100%" height="200" viewBox="0 0 600 200" fill="none">
+              <rect width="600" height="200" rx="12" fill="#F5F9FC"/>
+              <rect x="1" y="1" width="598" height="198" rx="11" stroke="#0F4C81" stroke-width="1" stroke-dasharray="6 4" fill="none"/>
+              <circle cx="300" cy="100" r="20" fill="#2CB1BC" opacity="0.2"/>
+              <circle cx="300" cy="100" r="10" fill="#0F4C81" opacity="0.8"/>
+              <text x="300" y="160" text-anchor="middle" fill="#0F4C81" font-family="Inter" font-size="12">123 Healthcare Boulevard, Medical District, NY 10001</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">
+            <svg width="32" height="32" viewBox="0 0 64 64" fill="none">
+              <path d="M32 8L32 56M8 32L56 32" stroke="#2CB1BC" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="32" cy="32" r="24" stroke="#0F4C81" stroke-width="3" fill="none"/>
+            </svg>
+            <span>MediCare<span class="text-accent">+</span></span>
+          </a>
+          <p>Providing exceptional healthcare with compassion, innovation, and excellence since 1998.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">General Consultation</a></li>
+            <li><a href="#services">Pediatrics</a></li>
+            <li><a href="#services">Dental Care</a></li>
+            <li><a href="#services">Diagnostics</a></li>
+            <li><a href="#services">Emergency Care</a></li>
+            <li><a href="#services">Pharmacy</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe to get health tips and updates.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit" aria-label="Subscribe">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 MediCare+ Clinic. All rights reserved.
+          |
+          Developed by
+          <a
+            href="https://github.com/NijoReegan"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="developer-link"
+          >
+            Nijo Reegan
+          </a>
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="notification" id="notification" role="alert">
+    <div class="notification-content">
+      <svg class="notification-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      <span id="notificationMessage"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
